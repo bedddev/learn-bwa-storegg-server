@@ -73,6 +73,7 @@ module.exports = {
                 player: {
                   id: player.id,
                   username: player.username,
+                  name: player.name,
                   email: player.email,
                   nama: player.nama,
                   phoneNumber: player.phoneNumber,
